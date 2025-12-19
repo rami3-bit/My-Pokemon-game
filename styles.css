@@ -2,3 +2,9 @@ body {
 	text-align: center;
 	background-color: antiquewhite;
 }
+.sprites-img {
+	  width: 200px;       /* storlek du vill ha */
+  height: auto;
+  image-rendering: pixelated; /* gör skalningen skarp */
+  image-rendering: crisp-edges;
+}
